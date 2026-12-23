@@ -1,0 +1,19 @@
+name: kstolu-mobile
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: kstolu
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Run node docker.mjs}
+      POSTGRES_DB: cafe
+    ports:
+      - "127.0.0.1:${KSTOLU_DB_PORT:-15438}:5432"
+    volumes:
+      - cafe_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kstolu -d cafe"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  cafe_data:

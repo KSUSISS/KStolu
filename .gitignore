@@ -1,0 +1,13 @@
+local.properties
+.gradle/
+.kotlin/
+.idea/
+**/build/
+**/node_modules/
+server/.local/
+.env
+.env.*
+!.env.example
+*.log
+*.iml
+/menu.png

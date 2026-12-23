@@ -1,0 +1,297 @@
+{
+  "user": null,
+  "categories": [
+    {
+      "id": 1,
+      "parent_id": null,
+      "code": "pizza",
+      "name": "Пицца",
+      "active": true
+    },
+    {
+      "id": 2,
+      "parent_id": null,
+      "code": "roll",
+      "name": "Роллы",
+      "active": true
+    },
+    {
+      "id": 3,
+      "parent_id": null,
+      "code": "hot",
+      "name": "Горячее",
+      "active": true
+    },
+    {
+      "id": 4,
+      "parent_id": 3,
+      "code": "noodle",
+      "name": "Лапша",
+      "active": true
+    },
+    {
+      "id": 5,
+      "parent_id": 3,
+      "code": "soup",
+      "name": "Супы",
+      "active": true
+    },
+    {
+      "id": 6,
+      "parent_id": null,
+      "code": "snack",
+      "name": "Закуски",
+      "active": true
+    },
+    {
+      "id": 7,
+      "parent_id": null,
+      "code": "drink",
+      "name": "Напитки",
+      "active": true
+    }
+  ],
+  "dishes": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Пепперони",
+      "description": "Пикантные колбаски, моцарелла и томатный соус",
+      "portion": "30 см",
+      "photo": 0,
+      "price_minor": 54900,
+      "available": true,
+      "extras": [
+        "Салфетки"
+      ]
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Маргарита",
+      "description": "Спелые томаты, моцарелла и свежий базилик",
+      "portion": "30 см",
+      "photo": 1,
+      "price_minor": 44900,
+      "available": true,
+      "extras": [
+        "Салфетки"
+      ]
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Четыре сыра",
+      "description": "Моцарелла, пармезан, чеддер и дорблю на сливочной основе",
+      "portion": "30 см",
+      "photo": 2,
+      "price_minor": 59900,
+      "available": true,
+      "extras": [
+        "Салфетки"
+      ]
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Цыплёнок BBQ",
+      "description": "Курица, красный лук, моцарелла и дымный соус барбекю",
+      "portion": "30 см",
+      "photo": 3,
+      "price_minor": 57900,
+      "available": true,
+      "extras": [
+        "Салфетки"
+      ]
+    },
+    {
+      "id": 5,
+      "category_id": 2,
+      "name": "Филадельфия",
+      "description": "Лосось, сливочный сыр, огурец, рис и нори",
+      "portion": "8 шт. · 250 г",
+      "photo": 4,
+      "price_minor": 48900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Палочки",
+        "Имбирь",
+        "Соевый соус"
+      ]
+    },
+    {
+      "id": 6,
+      "category_id": 2,
+      "name": "Калифорния",
+      "description": "Снежный краб, авокадо, огурец и икра масаго",
+      "portion": "8 шт. · 220 г",
+      "photo": 5,
+      "price_minor": 39900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Палочки",
+        "Имбирь",
+        "Соевый соус"
+      ]
+    },
+    {
+      "id": 7,
+      "category_id": 2,
+      "name": "Каппа маки",
+      "description": "Огурец, рис, нори и кунжут",
+      "portion": "8 шт. · 130 г",
+      "photo": 6,
+      "price_minor": 18900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Палочки",
+        "Имбирь",
+        "Соевый соус"
+      ]
+    },
+    {
+      "id": 8,
+      "category_id": 2,
+      "name": "Запечённый лосось",
+      "description": "Лосось, рис, нори и румяная сырная шапочка",
+      "portion": "8 шт. · 260 г",
+      "photo": 7,
+      "price_minor": 45900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Палочки",
+        "Имбирь",
+        "Соевый соус"
+      ]
+    },
+    {
+      "id": 9,
+      "category_id": 4,
+      "name": "Удон с курицей",
+      "description": "Пшеничная лапша, курица, сладкий перец и терияки",
+      "portion": "320 г",
+      "photo": 8,
+      "price_minor": 34900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Вилка"
+      ]
+    },
+    {
+      "id": 10,
+      "category_id": 4,
+      "name": "Соба с говядиной",
+      "description": "Гречневая лапша, говядина, овощи и кунжут",
+      "portion": "310 г",
+      "photo": 9,
+      "price_minor": 39900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Вилка"
+      ]
+    },
+    {
+      "id": 11,
+      "category_id": 5,
+      "name": "Том ям",
+      "description": "Острый бульон с кокосовым молоком, креветками, грибами и лаймом",
+      "portion": "350 мл",
+      "photo": 10,
+      "price_minor": 44900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Ложка"
+      ]
+    },
+    {
+      "id": 12,
+      "category_id": 5,
+      "name": "Куриный суп",
+      "description": "Куриный бульон, домашняя лапша, морковь и зелень",
+      "portion": "300 мл",
+      "photo": 11,
+      "price_minor": 21900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Ложка"
+      ]
+    },
+    {
+      "id": 13,
+      "category_id": 6,
+      "name": "Наггетсы",
+      "description": "Куриное филе в хрустящей панировке",
+      "portion": "6 шт. · 150 г",
+      "photo": 12,
+      "price_minor": 20900,
+      "available": true,
+      "extras": [
+        "Салфетки"
+      ]
+    },
+    {
+      "id": 14,
+      "category_id": 6,
+      "name": "Картофель фри",
+      "description": "Золотистый картофель с морской солью",
+      "portion": "150 г",
+      "photo": 13,
+      "price_minor": 15900,
+      "available": true,
+      "extras": [
+        "Салфетки"
+      ]
+    },
+    {
+      "id": 15,
+      "category_id": 7,
+      "name": "Лимонад",
+      "description": "Лимон, мята, сахарный сироп и газированная вода",
+      "portion": "400 мл",
+      "photo": 14,
+      "price_minor": 14900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Трубочка"
+      ]
+    },
+    {
+      "id": 16,
+      "category_id": 7,
+      "name": "Кола",
+      "description": "Газированный напиток со льдом",
+      "portion": "400 мл",
+      "photo": 15,
+      "price_minor": 12900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Трубочка"
+      ]
+    },
+    {
+      "id": 17,
+      "category_id": 7,
+      "name": "Клюквенный морс",
+      "description": "Клюква, сахар и вода",
+      "portion": "400 мл",
+      "photo": 16,
+      "price_minor": 13900,
+      "available": true,
+      "extras": [
+        "Салфетки",
+        "Трубочка"
+      ]
+    }
+  ],
+  "orders": []
+}
